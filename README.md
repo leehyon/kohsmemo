@@ -1,3 +1,4 @@
+- [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
 - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
 - [Letter to a junior technical writer](https://passo.uno/letter-to-a-junior-tech-writer/)
 - [我的 macOS 与 AI 环境配置偏好](https://blog.zhilu.site/2026/macos-ai-setup)
