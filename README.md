@@ -1,3 +1,4 @@
+- [State of AI 2026](https://openrouter.ai/state-of-ai/2026)
 - [Using Kindle Paperwhite 1st gen (5th gen) in 2026](https://issei.space/blog/kindle-paperwhite-5th-gen-2026/)
 - [Setting Up and Using the Pi Coding Agent](https://deepakness.com/blog/pi-agent-setup/)
 - [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
