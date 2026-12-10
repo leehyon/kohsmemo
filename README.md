@@ -1,3 +1,4 @@
+- [How to Keep 100,000 Lines of AI-Written Code from Rotting...](https://www.bestblogs.dev/en/article/3e715b5136)
 - [The Cryptographic Crisis in the Age of AI](https://www.bestblogs.dev/en/article/c1766282e2)
 - [Charlie Tyson: "The New Autodidacts"](https://yalereview.org/article/charlie-tyson-new-autodidacts)
 - [State of AI 2026](https://openrouter.ai/state-of-ai/2026)
