@@ -1,3 +1,4 @@
+- [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
 - [过去几个月，我在学习与开发中使用 AI Agent 的一点体会](https://fatbobman.com/zh/posts/learning-and-building-with-ai-agents/)
 - [How to Keep 100,000 Lines of AI-Written Code from Rotting...](https://www.bestblogs.dev/en/article/3e715b5136)
 - [The Cryptographic Crisis in the Age of AI](https://www.bestblogs.dev/en/article/c1766282e2)
