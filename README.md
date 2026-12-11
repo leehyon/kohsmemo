@@ -1,3 +1,4 @@
+- [10th Person](https://blainsmith.com/articles/10th-person/)
 - [Zig, C, Rust and Go: Which One for Which Job](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
 - [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
 - [过去几个月，我在学习与开发中使用 AI Agent 的一点体会](https://fatbobman.com/zh/posts/learning-and-building-with-ai-agents/)
