@@ -1,3 +1,4 @@
+- [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 - [10th Person](https://blainsmith.com/articles/10th-person/)
 - [Zig, C, Rust and Go: Which One for Which Job](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
 - [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
