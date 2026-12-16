@@ -1,3 +1,4 @@
+- [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 - [工程师要解决的一批新问题](https://transcrab.onev.cat/a/2026/12/the-new-set-of-problems-for-engineers-to-solve/)
 - [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 - [10th Person](https://blainsmith.com/articles/10th-person/)
