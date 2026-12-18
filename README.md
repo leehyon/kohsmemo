@@ -1,3 +1,4 @@
+- [Space Data Centers Don't Work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/)
 - [3 million open-weight models, and what’s inside one](https://ngrok.com/blog/open-weight-models)
 - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 - [工程师要解决的一批新问题](https://transcrab.onev.cat/a/2026/12/the-new-set-of-problems-for-engineers-to-solve/)
