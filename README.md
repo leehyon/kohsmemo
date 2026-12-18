@@ -1,3 +1,4 @@
+- [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 - [Space Data Centers Don't Work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/)
 - [3 million open-weight models, and what’s inside one](https://ngrok.com/blog/open-weight-models)
 - [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
