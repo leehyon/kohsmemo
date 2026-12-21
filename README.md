@@ -1,3 +1,4 @@
+- [全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕](https://www.ifanr.com/1702827)
 - [Top 10 Prompts to Try with GPT-6.3 Astra](https://www.sitepoint.com/gpt-6-3-astra-prompts/)
 - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 - [Space Data Centers Don't Work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/)
