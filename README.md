@@ -1,3 +1,4 @@
+- [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 - [语言与存在](https://dreams.plus/blog/2026/0022-language-and-being)
 - [NPU 编译器为什么偏爱 NHWC 布局](https://forcheetah.github.io/2026/12/22/aicompile09/)
 - [为什么 AI 看得懂照片，却认不准一张户型图？](https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/)
