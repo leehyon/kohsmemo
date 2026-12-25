@@ -1,3 +1,4 @@
+- [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
 - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 - [语言与存在](https://dreams.plus/blog/2026/0022-language-and-being)
